@@ -1,16 +1,24 @@
-## Hi there 👋
+# Morning, I'm BlazeVortex71 🎧
 
-<!--
-**BlazeVortex71/BlazeVortex71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curiosity-driven developer. Cloud engineer.
 
-Here are some ideas to get you started:
+I'm a cloud engineer. I break things, then fix them. Writing from Philadelphia, PA, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- Rust & WebAssembly, Python & pandas, Elixir, R, Python, Bash, TypeScript & React
+
+## About me
+
+- 🌱 Learning Dutch and Malay
+- 🔭 Currently building a notes app
+- 🎯 Interested in performance and clean code
+- 📍 Based in Philadelphia, PA, USA
+
+## Things I'm into
+
+- performance
+- clean code
+- web performance
+
+_Happy coding!_
